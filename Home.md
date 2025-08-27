@@ -1,7 +1,7 @@
 Welcome to the pyqtdeploy-pyqt6ios-experiment wiki!
 
 PyQt6 が iOS で動くと言うデモンストレーションを授業でしたくて、
-とりあえず PyQt6 と iOS でコンパイルが通るように pyqtdeploy を書き換えています。
+とりあえず PyQt6 と iOS でコンパイルが通るように riverbankcomputingの pyqtdeploy を書き換えています。
 
 わたしは PyQt6 についても Qt についても Python, C++ についてもあまり知識がないので、
 なにか危険な書き換えをしてしまっているかもしれません。注意してください。
@@ -28,7 +28,7 @@ python build-demo.py --target ios-64 --qmake /Users/xxx/Qt/6.9.1/ios/bin/qmake -
 -----------------------
 
 I wanted to demonstrate running PyQt6 on iOS in my class,
-so I’ve been modifying pyqtdeploy just enough to make it compile with PyQt6 and iOS.
+so I’ve been modifying riverbankcomputing's pyqtdeploy just enough to make it compile with PyQt6 and iOS.
 
 Since I don’t have much knowledge about PyQt6, Qt, Python, or C++,
 I may have made some unsafe changes. Please be careful.
