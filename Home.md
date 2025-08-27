@@ -7,13 +7,21 @@ PyQt6 が iOS で動くと言うデモンストレーションを授業でした
 なにか危険な書き換えをしてしまっているかもしれません。注意してください。
 
 試してみたい場合は、
+
 pip install PyQt6 PyQt6_sip pyqt-builder
+
 しておきます。
+
 さらに本リポジトリを zipでダウンロードし、展開したフォルダで
+
 pip install -e .
+
 してください。書き換えた pyqtdeployが使えるようになります。
+
 その後、demo フォルダに入って、
+
 python build-demo.py --target ios-64 --qmake /Users/xxx/Qt/6.9.1/ios/bin/qmake --verbose
+
 などすると、xcodeproj ができます。それを xcode で開いてビルドすれば、iOSアプリが立ち上がるはずです。
 （qmake のパスは環境によって書き換えてください）
 
