@@ -14,7 +14,7 @@ pip install PyQt6 PyQt6_sip pyqt-builder
 
 さらに本リポジトリを zipでダウンロードし、展開したフォルダで
 
-pip install -e .
+pip install .
 
 してください。書き換えた pyqtdeployが使えるようになります。
 
